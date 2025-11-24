@@ -226,5 +226,5 @@ Para dúvidas ou problemas, verifique:
 
 ---
 
-**Desenvolvido para atender 100% dos requisitos do projeto de Banco de Dados Relacional em Oracle.**
+**Desenvolvido por Pietro Saccarrão Cougo - RM555839**
 
